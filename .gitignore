@@ -1,0 +1,9 @@
+# Database credentials
+db.php
+
+# AWS private keys
+*.pem
+
+# Temporary files
+*.backup
+*.log
